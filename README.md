@@ -1,6 +1,6 @@
 # 📱 User-Based Notes - Flutter Mobile App
 
-Kullanıcı bazlı not yönetim sistemi için geliştirilmiş modern Flutter mobil uygulaması. NestJS backend API ([user-based-note-api](../user-based-note-api)) ile entegre çalışır.
+Kullanıcı bazlı not yönetim sistemi için geliştirilmiş modern Flutter mobil uygulaması. NestJS backend API ([user-based-note-api](https://github.com/ahmetakaslan1/user-based-note-api)) ile entegre çalışır.
 
 ## 🎯 Özellikler
 
